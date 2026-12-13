@@ -1,0 +1,6 @@
+/* Tailwind CSS (all styling is done with Tailwind classes in the components) */
+@import "tailwindcss";
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
